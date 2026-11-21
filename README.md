@@ -15,7 +15,8 @@ https://robertoastra.github.io/campo-di-risonanza/
 
 - Book I published (Italian and English editions)
 - Book II and Book III in development
-- Scientific treatise in progress
+- Scientific Treatise 1.0 published (Italian and English editions)
+- Epistemological essay *Senziente senza permesso* published in Italian (English edition forthcoming)
 
 ---
 
