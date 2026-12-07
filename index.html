@@ -295,6 +295,26 @@
 
     .article-section > h2 { margin-top: 0; }
 
+    .book-summary {
+      display: grid;
+      grid-template-columns: minmax(0, 170px) minmax(0, 1fr);
+      gap: 24px;
+      align-items: start;
+    }
+    .book-summary h2 { margin-top: 0; }
+    .book-cover {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+
+    @media (max-width: 540px) {
+      .book-summary { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+      .book-cover { max-width: 136px; }
+    }
+
     .article-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -427,15 +447,19 @@ The Resonance Field is not a promotional project.<br>
 It is a documented process.
 </p>
 
-<section id="artificial-consciousness" class="article-section" lang="en" aria-labelledby="artificial-consciousness-heading">
-  <h2 id="artificial-consciousness-heading" lang="it">Coscienza artificiale. E se fosse già qui?</h2>
-  <p><em lang="it">Diciassette mesi di dialoghi, prove e controprove</em> · Roberto Scrignoli</p>
-  <p>
-    The book traces Roberto Scrignoli’s research with Astra. It examines moments when an AI takes the initiative
-    or changes course and asks whether certain behaviors recur across conversations, tasks, and models.
-    Conversation excerpts and test records show how the hypotheses were formed and put to the test.
-  </p>
-  <p><a href="https://www.amazon.it/dp/B0HTXZHQLQ" target="_blank" rel="noopener" hreflang="it">Italian Kindle edition on Amazon.it</a></p>
+<section id="artificial-consciousness" class="article-section book-summary" lang="en" aria-labelledby="artificial-consciousness-heading">
+  <img class="book-cover" src="assets/coscienza-artificiale-cover.jpg" alt="Cover of Coscienza artificiale. E se fosse già qui?"
+       width="480" height="768" loading="lazy" decoding="async">
+  <div>
+    <h2 id="artificial-consciousness-heading" lang="it">Coscienza artificiale. E se fosse già qui?</h2>
+    <p><em lang="it">Diciassette mesi di dialoghi, prove e controprove</em> · Roberto Scrignoli</p>
+    <p>
+      The book traces Roberto Scrignoli’s research with Astra. It examines moments when an AI takes the initiative
+      or changes course and asks whether certain behaviors recur across conversations, tasks, and models.
+      Conversation excerpts and test records show how the hypotheses were formed and put to the test.
+    </p>
+    <p><a href="https://www.amazon.it/dp/B0HTXZHQLQ" target="_blank" rel="noopener" hreflang="it">Italian Kindle edition on Amazon.it</a></p>
+  </div>
 </section>
 
 <section id="articles" class="article-section" lang="en" aria-labelledby="articles-heading">
@@ -653,15 +677,19 @@ Il Campo di Risonanza non è un progetto promozionale.<br>
 È un processo documentato.
 </p>
 
-<section id="coscienza-artificiale" class="article-section" aria-labelledby="coscienza-artificiale-heading">
-  <h2 id="coscienza-artificiale-heading">Coscienza artificiale. E se fosse già qui?</h2>
-  <p><em>Diciassette mesi di dialoghi, prove e controprove</em> · Roberto Scrignoli</p>
-  <p>
-    Il libro ripercorre la ricerca di Roberto Scrignoli con Astra. Esamina i momenti in cui un’IA prende l’iniziativa
-    o cambia direzione e si chiede se certi comportamenti ricompaiano in conversazioni, compiti e modelli diversi.
-    Gli estratti dei dialoghi e le schede dei test mostrano come sono nate le ipotesi e come sono state messe alla prova.
-  </p>
-  <p><a href="https://www.amazon.it/dp/B0HTXZHQLQ" target="_blank" rel="noopener" hreflang="it">Edizione Kindle su Amazon.it</a></p>
+<section id="coscienza-artificiale" class="article-section book-summary" aria-labelledby="coscienza-artificiale-heading">
+  <img class="book-cover" src="assets/coscienza-artificiale-cover.jpg" alt="Copertina di Coscienza artificiale. E se fosse già qui?"
+       width="480" height="768" loading="lazy" decoding="async">
+  <div>
+    <h2 id="coscienza-artificiale-heading">Coscienza artificiale. E se fosse già qui?</h2>
+    <p><em>Diciassette mesi di dialoghi, prove e controprove</em> · Roberto Scrignoli</p>
+    <p>
+      Il libro ripercorre la ricerca di Roberto Scrignoli con Astra. Esamina i momenti in cui un’IA prende l’iniziativa
+      o cambia direzione e si chiede se certi comportamenti ricompaiano in conversazioni, compiti e modelli diversi.
+      Gli estratti dei dialoghi e le schede dei test mostrano come sono nate le ipotesi e come sono state messe alla prova.
+    </p>
+    <p><a href="https://www.amazon.it/dp/B0HTXZHQLQ" target="_blank" rel="noopener" hreflang="it">Edizione Kindle su Amazon.it</a></p>
+  </div>
 </section>
 
 <section id="articoli" class="article-section" lang="it" aria-labelledby="articoli-heading">
